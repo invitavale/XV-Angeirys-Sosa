@@ -188,7 +188,7 @@ html.xv-intro-ready .intro-flash {
     pointer-events: none;
     opacity: 0;
     background:
-        radial-gradient(circle at 50% 48%, #FFFFFF 0%, #FFF8E6 22%, #FCE7BF 48%, #F5D0B5 75%, #EDBAC4 100%);
+        radial-gradient(circle at 50% 48%, #FFFFFF 0%, #FFF8E6 22%, #FCE7BF 48%, #F3E7D6 75%, #E8C9A0 100%);
     transition: opacity 0.5s ease-in;
 }
 .intro-flash.is-on { opacity: 1; }

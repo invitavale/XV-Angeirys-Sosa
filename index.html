@@ -4,14 +4,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Angeirys Estheisy Sosa - Mis XV Años</title>
-    <link rel="preload" as="image" href="petalos.png">
-    <link rel="preload" as="image" href="foto0.jpg">
-    <link rel="preload" as="image" href="intro-poster.jpg?v=2">
+    <meta name="description" content="Domingo 3 de enero · 5:00 p. m. · Villa Las Olas, Guayacanes">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Mis XV Años · Angeirys Estheisy Sosa">
+    <meta property="og:description" content="Domingo 3 de enero · 5:00 p. m. · Villa Las Olas, Guayacanes">
+    <meta property="og:url" content="https://invitavale.com/XV-Angeirys-Sosa/">
+    <meta property="og:image" content="https://invitavale.com/XV-Angeirys-Sosa/og-portada.jpg?v=2">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="632">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="preload" as="image" href="petalos.png?v=2">
+    <link rel="preload" as="image" href="foto0.jpg?v=2">
+    <link rel="preload" as="image" href="intro-poster.jpg?v=3">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="CCSB.css?v=11">
-    <link rel="stylesheet" href="intro.css?v=5">
+    <link rel="stylesheet" href="CCSB.css?v=13">
+    <link rel="stylesheet" href="intro.css?v=6">
     <script src="https://cdn.lordicon.com/lordicon.js"></script>
     <style>
         /* Carrusel: 3 imágenes simultáneamente con foto central destacada */
@@ -42,7 +51,7 @@
             max-height: 100%;
             object-fit: contain;
             border-radius: 0;
-            box-shadow: 0 10px 24px rgba(156, 106, 114,0.35);
+            box-shadow: 0 10px 24px rgba(122, 28, 42,0.35);
             transition: transform 0.25s ease, box-shadow 0.25s ease;
         }
 
@@ -56,8 +65,8 @@
             box-sizing: border-box !important;
             margin: 0 auto;
             object-fit: contain !important;
-            background: #9C6A72 !important;
-            border: 6px solid #9C6A72 !important;
+            background: #7A1C2A !important;
+            border: 6px solid #7A1C2A !important;
             border-bottom-width: 20px !important;
         }
 
@@ -144,7 +153,7 @@
         /* Ajuste temporal: mantener altura visible sin tocar el attachment */
         @media (min-width: 1025px) {
             .hero-section {
-                background-image: url('foto0.jpg') !important;
+                background-image: url('foto0.jpg?v=2') !important;
             }
         }
 
@@ -155,8 +164,8 @@
         <!-- Video de introducción: en pausa hasta que tocan la pantalla -->
         <div id="introLayer" class="intro-layer">
             <div class="intro-backdrop"></div>
-            <video id="introVideo" class="intro-video" muted playsinline webkit-playsinline preload="auto" poster="intro-poster.jpg?v=2">
-                <source src="intro.mp4?v=2" type="video/mp4">
+            <video id="introVideo" class="intro-video" muted playsinline webkit-playsinline preload="auto" poster="intro-poster.jpg?v=3">
+                <source src="intro.mp4?v=3" type="video/mp4">
             </video>
             <div id="introTap" class="intro-tap" role="button" tabindex="0" aria-label="Toca para abrir tu invitación">
                 <span class="intro-tap-ring"></span>
@@ -175,19 +184,19 @@
         <div id="musicPlayer" class="music-player" style="display: none;">
             <button id="musicToggle" class="music-button modern-icon" title="Reproducir/Pausar música">
                 <svg id="volumeIcon" width="20" height="20" viewBox="0 0 24 24" fill="none">
-                    <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" fill="#9C6A72" stroke="#fff" stroke-width="1"></polygon>
-                    <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.08" stroke="#9C6A72" stroke-width="2"></path>
-                    <circle cx="6.5" cy="12" r="1" fill="#C9A0A6"/>
+                    <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" fill="#7A1C2A" stroke="#fff" stroke-width="1"></polygon>
+                    <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.08" stroke="#7A1C2A" stroke-width="2"></path>
+                    <circle cx="6.5" cy="12" r="1" fill="#C9A45C"/>
                 </svg>
             </button>
         </div>
 
         <!-- Hero Section -->
         <div class="hero-section">
-            <img class="hero-bg" src="foto0.jpg" alt="Portada XV años de Angeirys">
+            <img class="hero-bg" src="foto0.jpg?v=2" alt="Portada XV años de Angeirys">
             <div class="hero-overlay"></div>
             <div class="top-garland">
-                <img src="separador-rosass.png" alt="">
+                <img src="separador-rosass.png?v=2" alt="">
             </div>
             <div class="hero-content">
                 <div class="hero-text">
@@ -206,7 +215,7 @@
         <!-- Content -->
         <div class="content">
         <div class="section-divider">
-            <img src="separador-rosass.png" alt="">
+            <img src="separador-rosass.png?v=2" alt="">
         </div>
         <!-- Countdown -->
         <section class="countdown-section">
@@ -232,15 +241,27 @@
         </section>
 
         <!-- Fecha y Lugar -->
-        <div class="section-divider">
-            <img src="separador-rosass.png" alt="">
+        <div class="wave-divider" style="--wave-from:#FBF5EC;--wave-to:#F2E2CC" aria-hidden="true">
+            <svg viewBox="0 0 1440 90" preserveAspectRatio="none">
+                <path class="w-back" d="M0,34 C260,78 500,0 740,28 C980,58 1220,6 1440,30 L1440,90 L0,90 Z"/>
+                <path class="w-mid" d="M0,44 C250,84 490,8 730,36 C970,66 1210,16 1440,40 L1440,90 L0,90 Z"/>
+                <path class="w-front" d="M0,54 C240,90 480,18 720,46 C960,74 1200,26 1440,50 L1440,90 L0,90 Z"/>
+            </svg>
         </div>
         <section class="events-section">
+            <div class="xv-calendar" aria-label="Calendario: domingo 3 de enero de 2027">
+                <p class="cal-kicker">Reserva la fecha</p>
+                <div class="cal-card">
+                    <div class="cal-head"><span class="cal-month">Enero</span><span class="cal-year">2027</span></div>
+                    <div class="cal-grid"><span class="cal-wd">D</span><span class="cal-wd">L</span><span class="cal-wd">M</span><span class="cal-wd">M</span><span class="cal-wd">J</span><span class="cal-wd">V</span><span class="cal-wd">S</span><span></span><span></span><span></span><span></span><span></span><span class="cal-day">1</span><span class="cal-day">2</span><span class="cal-day is-event"><b>3</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 5 6.4 5c2.1 0 3.6 1.2 4.6 2.7C12 6.2 13.5 5 15.6 5 19 5 21.1 8.4 19.6 11.8 17.5 16.4 12 21 12 21z"/></svg></span><span class="cal-day">4</span><span class="cal-day">5</span><span class="cal-day">6</span><span class="cal-day">7</span><span class="cal-day">8</span><span class="cal-day">9</span><span class="cal-day">10</span><span class="cal-day">11</span><span class="cal-day">12</span><span class="cal-day">13</span><span class="cal-day">14</span><span class="cal-day">15</span><span class="cal-day">16</span><span class="cal-day">17</span><span class="cal-day">18</span><span class="cal-day">19</span><span class="cal-day">20</span><span class="cal-day">21</span><span class="cal-day">22</span><span class="cal-day">23</span><span class="cal-day">24</span><span class="cal-day">25</span><span class="cal-day">26</span><span class="cal-day">27</span><span class="cal-day">28</span><span class="cal-day">29</span><span class="cal-day">30</span><span class="cal-day">31</span></div>
+                </div>
+                <p class="cal-note">Domingo 3 de enero · 5:00 p. m.</p>
+            </div>
             <div class="events-container events-container-single">
                 <!-- Fiesta de XV -->
                 <div class="event-card">
                     <div class="event-icon modern-icon">
-                        <img src="icono-corona.png" alt="Corona dorada" class="icon-img">
+                        <img src="icono-corona.png?v=2" alt="Corona dorada" class="icon-img">
                     </div>
                     <h3 class="event-title">Fiesta de XV Años</h3>
                     <div class="event-details">
@@ -250,17 +271,21 @@
                     </div>
                     <div class="event-details">
                         <h4>Lugar</h4>
-                        <p>Alcázar de Linda</p>
-                        <p class="event-address">San Pedro de Macorís, 21000</p>
+                        <p>Villa Las Olas</p>
+                        <p class="event-address">Guayacanes</p>
                     </div>
-                    <button class="btn-wedding" onclick="openLocation('reception')">¿Cómo llegar?</button>
+                    <p class="event-punctuality">La ubicación exacta se compartirá el día del evento.</p>
                 </div>
             </div>
         </section>
 
         <!-- Photo Gallery -->
-        <div class="section-divider">
-            <img src="separador-rosass.png" alt="">
+        <div class="wave-divider" style="--wave-from:#F2E2CC;--wave-to:#FBF5EC" aria-hidden="true">
+            <svg viewBox="0 0 1440 90" preserveAspectRatio="none">
+                <path class="w-back" d="M0,34 C260,78 500,0 740,28 C980,58 1220,6 1440,30 L1440,90 L0,90 Z"/>
+                <path class="w-mid" d="M0,44 C250,84 490,8 730,36 C970,66 1210,16 1440,40 L1440,90 L0,90 Z"/>
+                <path class="w-front" d="M0,54 C240,90 480,18 720,46 C960,74 1200,26 1440,50 L1440,90 L0,90 Z"/>
+            </svg>
         </div>
         <section class="gallery-section">
             <div class="gallery-container">
@@ -269,11 +294,11 @@
                 
                 <div class="camera-icon modern-icon">
                     <svg width="70" height="70" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <rect x="6" y="18" width="52" height="36" rx="6" fill="#9C6A72"/>
-                        <rect x="24" y="10" width="16" height="10" rx="2" fill="#9C6A72"/>
-                        <circle cx="32" cy="36" r="11" fill="#FFF9F2"/>
-                        <circle cx="32" cy="36" r="6" fill="#9C6A72"/>
-                        <circle cx="48" cy="26" r="2.5" fill="#FFF9F2"/>
+                        <rect x="6" y="18" width="52" height="36" rx="6" fill="#7A1C2A"/>
+                        <rect x="24" y="10" width="16" height="10" rx="2" fill="#7A1C2A"/>
+                        <circle cx="32" cy="36" r="11" fill="#FBF5EC"/>
+                        <circle cx="32" cy="36" r="6" fill="#7A1C2A"/>
+                        <circle cx="48" cy="26" r="2.5" fill="#FBF5EC"/>
                     </svg>
                 </div>
                 <!-- Carrusel -->
@@ -282,22 +307,31 @@
                   <div class="carousel-track-container">
                     <div class="carousel-track" id="carouselTrack">
                       <div class="carousel-item">
-                        <img class="framed-photo" src="foto1.jpg" alt="Foto 1 de los XV años">
+                        <img class="framed-photo" src="foto1.jpg?v=2" alt="Foto 1 de los XV años">
                       </div>
                       <div class="carousel-item">
-                        <img class="framed-photo" src="foto2.jpg" alt="Foto 2 de los XV años">
+                        <img class="framed-photo" src="foto2.jpg?v=2" alt="Foto 2 de los XV años">
                       </div>
                       <div class="carousel-item">
-                        <img class="framed-photo" src="foto3.jpg" alt="Foto 3 de los XV años">
+                        <img class="framed-photo" src="foto3.jpg?v=2" alt="Foto 3 de los XV años">
                       </div>
                       <div class="carousel-item">
-                        <img class="framed-photo" src="foto4.jpg" alt="Foto 4 de los XV años">
+                        <img class="framed-photo" src="foto4.jpg?v=2" alt="Foto 4 de los XV años">
                       </div>
                       <div class="carousel-item">
-                        <img class="framed-photo" src="foto5.jpg" alt="Foto 5 de los XV años">
+                        <img class="framed-photo" src="foto5.jpg?v=2" alt="Foto 5 de los XV años">
                       </div>
                       <div class="carousel-item">
-                        <img class="framed-photo" src="foto6.jpg" alt="Foto 6 de los XV años">
+                        <img class="framed-photo" src="foto6.jpg?v=2" alt="Foto 6 de los XV años">
+                      </div>
+                      <div class="carousel-item">
+                        <img class="framed-photo" src="foto7.jpg?v=2" alt="Foto 7 de los XV años">
+                      </div>
+                      <div class="carousel-item">
+                        <img class="framed-photo" src="foto8.jpg?v=2" alt="Foto 8 de los XV años">
+                      </div>
+                      <div class="carousel-item">
+                        <img class="framed-photo" src="foto9.jpg?v=2" alt="Foto 9 de los XV años">
                       </div>
                     </div>
                   </div>
@@ -305,15 +339,19 @@
                 </div>
 
                 <div class="carousel-counter">
-                  <span id="currentSlide">1</span> / <span id="totalSlides">6</span> fotos
+                  <span id="currentSlide">1</span> / <span id="totalSlides">9</span> fotos
                 </div>
 
             </div>
         </section>
 
         <!-- Party Information -->
-        <div class="section-divider">
-            <img src="separador-rosass.png" alt="">
+        <div class="wave-divider" style="--wave-from:#FBF5EC;--wave-to:#F2E2CC" aria-hidden="true">
+            <svg viewBox="0 0 1440 90" preserveAspectRatio="none">
+                <path class="w-back" d="M0,34 C260,78 500,0 740,28 C980,58 1220,6 1440,30 L1440,90 L0,90 Z"/>
+                <path class="w-mid" d="M0,44 C250,84 490,8 730,36 C970,66 1210,16 1440,40 L1440,90 L0,90 Z"/>
+                <path class="w-front" d="M0,54 C240,90 480,18 720,46 C960,74 1200,26 1440,50 L1440,90 L0,90 Z"/>
+            </svg>
         </div>
         <section class="party-section">
             <div class="party-container">
@@ -323,7 +361,7 @@
                 <div class="party-grid">
                     <div class="party-card">
                         <div class="party-icon modern-icon bowtie-icon">
-                            <img src="icono-vestimenta.png" alt="Vestido y traje" class="icon-img">
+                            <img src="icono-vestimenta.png?v=2" alt="Vestido y traje" class="icon-img">
                         </div>
                         <h3>Código de Vestimenta</h3>
                         <p class="dresscode-formal">Formal</p>
@@ -333,11 +371,11 @@
                     <div class="party-card">
                         <div class="party-icon modern-icon">
                             <svg width="70" height="70" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <rect x="6" y="18" width="52" height="36" rx="6" fill="#9C6A72"/>
-                                <rect x="24" y="10" width="16" height="10" rx="2" fill="#9C6A72"/>
-                                <circle cx="32" cy="36" r="11" fill="#FFF9F2"/>
-                                <circle cx="32" cy="36" r="6" fill="#9C6A72"/>
-                                <circle cx="48" cy="26" r="2.5" fill="#FFF9F2"/>
+                                <rect x="6" y="18" width="52" height="36" rx="6" fill="#7A1C2A"/>
+                                <rect x="24" y="10" width="16" height="10" rx="2" fill="#7A1C2A"/>
+                                <circle cx="32" cy="36" r="11" fill="#FBF5EC"/>
+                                <circle cx="32" cy="36" r="6" fill="#7A1C2A"/>
+                                <circle cx="48" cy="26" r="2.5" fill="#FBF5EC"/>
                             </svg>
                         </div>
                         <h3>Comparte tus Fotos</h3>
@@ -349,7 +387,7 @@
                 <!-- Aviso: celebración sin niños -->
                 <div class="party-card no-kids-card">
                     <div class="party-icon no-kids-icon">
-                        <img src="icono-no-ninos.png" alt="Ícono de no se permiten niños" class="icon-img">
+                        <img src="icono-no-ninos.png?v=2" alt="Ícono de no se permiten niños" class="icon-img">
                     </div>
                     <h3>Celebración sin Niños</h3>
                     <p>Esta noche la hemos preparado con mucha ilusión para celebrar en grande junto a mis amigos y seres queridos. Por el horario, la música y la dinámica de la fiesta, el espacio no está pensado para los más pequeños, por eso les pedimos con todo cariño asistir sin niños.</p>
@@ -359,8 +397,12 @@
         </section>
 
         <!-- Gifts -->
-        <div class="section-divider">
-            <img src="separador-rosass.png" alt="">
+        <div class="wave-divider" style="--wave-from:#F2E2CC;--wave-to:#FBF5EC" aria-hidden="true">
+            <svg viewBox="0 0 1440 90" preserveAspectRatio="none">
+                <path class="w-back" d="M0,34 C260,78 500,0 740,28 C980,58 1220,6 1440,30 L1440,90 L0,90 Z"/>
+                <path class="w-mid" d="M0,44 C250,84 490,8 730,36 C970,66 1210,16 1440,40 L1440,90 L0,90 Z"/>
+                <path class="w-front" d="M0,54 C240,90 480,18 720,46 C960,74 1200,26 1440,50 L1440,90 L0,90 Z"/>
+            </svg>
         </div>
         <section class="gifts-section">
             <div class="gifts-container">
@@ -368,7 +410,7 @@
                 <p class="section-subtitle">Si deseas regalarme algo más que tu hermosa presencia.</p>
                 
                 <div class="gift-icon modern-icon">
-                    <img src="icono-regalo.png" alt="Regalo" class="icon-img">
+                    <img src="icono-regalo.png?v=2" alt="Regalo" class="icon-img">
                 </div>
 
                 <button class="btn-wedding gifts-toggle" type="button" onclick="toggleGiftOptions(this)" aria-expanded="false" aria-controls="giftOptions">Ver más</button>
@@ -406,8 +448,12 @@
         </section>
 
         <!-- RSVP -->
-        <div class="section-divider">
-            <img src="separador-rosass.png" alt="">
+        <div class="wave-divider" style="--wave-from:#FBF5EC;--wave-to:#F2E2CC" aria-hidden="true">
+            <svg viewBox="0 0 1440 90" preserveAspectRatio="none">
+                <path class="w-back" d="M0,34 C260,78 500,0 740,28 C980,58 1220,6 1440,30 L1440,90 L0,90 Z"/>
+                <path class="w-mid" d="M0,44 C250,84 490,8 730,36 C970,66 1210,16 1440,40 L1440,90 L0,90 Z"/>
+                <path class="w-front" d="M0,54 C240,90 480,18 720,46 C960,74 1200,26 1440,50 L1440,90 L0,90 Z"/>
+            </svg>
         </div>
         <section class="rsvp-section">
             <div class="rsvp-container">
@@ -416,13 +462,13 @@
                 
                 <div class="whatsapp-icon modern-icon">
                     <svg width="80" height="80" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <rect x="8" y="4" width="32" height="40" rx="3" fill="#9C6A72"/>
-                        <path d="M28 4v9a3 3 0 0 0 3 3h9" fill="#3A2A1C"/>
+                        <rect x="8" y="4" width="32" height="40" rx="3" fill="#7A1C2A"/>
+                        <path d="M28 4v9a3 3 0 0 0 3 3h9" fill="#4A1F24"/>
                         <rect x="14" y="20" width="20" height="2.4" rx="1.2" fill="#fff"/>
                         <rect x="14" y="26" width="20" height="2.4" rx="1.2" fill="#fff"/>
                         <rect x="14" y="32" width="13" height="2.4" rx="1.2" fill="#fff"/>
                         <circle cx="34" cy="34" r="8" fill="#fff"/>
-                        <path d="M30.5 34l2.3 2.3 4.3-4.6" stroke="#9C6A72" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                        <path d="M30.5 34l2.3 2.3 4.3-4.6" stroke="#7A1C2A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
                     </svg>
                 </div>
 
@@ -431,8 +477,12 @@
         </section>
 
         <!-- Footer -->
-        <div class="section-divider">
-            <img src="separador-rosass.png" alt="">
+        <div class="wave-divider" style="--wave-from:#F2E2CC;--wave-to:#FBF5EC" aria-hidden="true">
+            <svg viewBox="0 0 1440 90" preserveAspectRatio="none">
+                <path class="w-back" d="M0,34 C260,78 500,0 740,28 C980,58 1220,6 1440,30 L1440,90 L0,90 Z"/>
+                <path class="w-mid" d="M0,44 C250,84 490,8 730,36 C970,66 1210,16 1440,40 L1440,90 L0,90 Z"/>
+                <path class="w-front" d="M0,54 C240,90 480,18 720,46 C960,74 1200,26 1440,50 L1440,90 L0,90 Z"/>
+            </svg>
         </div>
         <footer class="footer">
             <div class="footer-content">
@@ -449,13 +499,11 @@
                 <button class="modal-close" onclick="closeDressCodeModal()" aria-label="Cerrar">&times;</button>
                 <h2 class="modal-title-dark">Código de Vestimenta</h2>
                 <p class="dresscode-type">Formal</p>
-                <p class="modal-text-dark">Estos colores están reservados para la quinceañera. Con cariño, te pedimos evitarlos:</p>
+                <p class="modal-text-dark">Estos colores están reservados para la quinceañera y la decoración. Con cariño, te pedimos evitarlos:</p>
                 <div class="dresscode-colors dresscode-banned">
-                    <div class="banned-color"><span class="color-dot" style="background:linear-gradient(135deg,#C8868F 50%,#D9A3AA 50%);"></span><small>Rosa viejo y rosa empolvado</small></div>
-                    <div class="banned-color"><span class="color-dot" style="background:linear-gradient(135deg,#DCC0B0 50%,#E6C8C0 50%);"></span><small>Champán rosado y nude rosado</small></div>
-                    <div class="banned-color"><span class="color-dot" style="background:linear-gradient(135deg,#9EA2A8 0%,#F4F5F7 40%,#B5B9BF 58%,#ECEDEF 100%);"></span><small>Plateado brillante</small></div>
-                    <div class="banned-color"><span class="color-dot" style="background:linear-gradient(135deg,#FFFFFF 50%,#FFFBEA 50%);"></span><small>Blanco y marfil</small></div>
-                    <div class="banned-color"><span class="color-dot" style="background:#C9CBCE;"></span><small>Gris</small></div>
+                    <div class="banned-color"><span class="color-dot" style="background:linear-gradient(135deg,#FFFFFF 50%,#F6EBD8 50%);"></span><small>Blanco, crema y marfil</small></div>
+                    <div class="banned-color"><span class="color-dot" style="background:linear-gradient(135deg,#B8935A 0%,#F2DFA8 45%,#C9A45C 60%,#EAD7A4 100%);"></span><small>Champán y dorado brillante</small></div>
+                    <div class="banned-color"><span class="color-dot" style="background:linear-gradient(135deg,#5E1220 50%,#7A1C2A 50%);"></span><small>Rojo vino</small></div>
                 </div>
             </div>
         </div>
@@ -498,7 +546,7 @@
         })();
         </script>
         <script src="JAVAB.js?v=24" defer></script>
-        <script src="intro.js?v=5" defer></script>
+        <script src="intro.js?v=6" defer></script>
         <script>
 /* =========================================================
    Lista de regalos — XV Angeirys
@@ -607,7 +655,7 @@
             card.disabled = taken;
             card.setAttribute('aria-pressed', sel ? 'true' : 'false');
             card.innerHTML =
-                '<span class="gl-img"><img src="' + IMGS[id] + '" alt="" loading="lazy">' +
+                '<span class="gl-img"><img src="' + IMGS[id] + '" alt="">' +
                 (taken ? '<span class="gl-badge">Reservado</span>' : '<span class="gl-check" aria-hidden="true"></span>') +
                 '</span>' +
                 '<span class="gl-num">' + (i + 1) + '</span>' +
@@ -717,3 +765,4 @@
         </script>
 </body>
 </html>
+

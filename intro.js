@@ -293,7 +293,7 @@
             this.ctx = this.el.getContext('2d');
             this.img = new Image();
             this.img.onload = () => { this.ready = true; };
-            this.img.src = 'petalos.png';
+            this.img.src = 'petalos.png?v=2';
             this.fit();
             window.addEventListener('resize', () => this.fit());
             this.el.classList.add('is-active');
@@ -353,7 +353,7 @@
                 ctx.drawImage(this.img, p.k * this.CELL, 0, this.CELL, this.CELL, -p.s / 2, -p.s / 2, p.s, p.s);
             } else {
                 const r = p.s * 0.4;
-                ctx.fillStyle = '#F2A7BE';
+                ctx.fillStyle = '#8E2333';
                 ctx.beginPath();
                 ctx.moveTo(0, r);
                 ctx.bezierCurveTo(r * 0.95, r * 0.35, r * 0.7, -r * 0.9, 0, -r * 0.55);
