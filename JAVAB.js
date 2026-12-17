@@ -266,7 +266,7 @@ function openLocation(location) {
 
 function sharePhotos() {
     // Ejemplo: aquí se debe colocar el enlace real a la carpeta de Google Drive.
-    window.open('https://photos.app.goo.gl/p9PGQHWrvLG1Bpj28', '_blank');
+    window.open('https://photos.app.goo.gl/BjSFcW1h5ksEkkPW9', '_blank');
 }
 
 function showDressCode() {
