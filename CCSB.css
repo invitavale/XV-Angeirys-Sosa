@@ -2032,3 +2032,8 @@ html.gl-lock, html.gl-lock body { overflow: hidden; }
     .gallery-section .carousel-item { height: 460px !important; }
     .gallery-section .carousel-item img { max-height: 460px !important; }
 }
+
+/* v14 — Código de vestimenta como imagen */
+.dresscode-modal:has(.dresscode-img) { background: #FBF5EC !important; padding: 0 !important; max-width: 460px; width: 92%; overflow: hidden; border-color: #C9A45C; }
+.dresscode-img { display: block; width: 100%; height: auto; max-height: 86vh; object-fit: contain; }
+.dresscode-modal:has(.dresscode-img) .modal-close { background: rgba(122,28,42,.9) !important; color: #fff !important; z-index: 2; }
